@@ -153,7 +153,7 @@
 </p> --> 
 
 <p align="right">
-  <sub><i>Last updated: June 2, 2026</i></sub>
+  <sub><i>Last updated: December 27, 2026</i></sub>
 </p>
 
 
